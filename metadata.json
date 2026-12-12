@@ -1,0 +1,6 @@
+{
+  "name": "Dimaag Ka Dahi",
+  "description": "Bilingual Hindi & English quiz and puzzle game with 999 levels, lifelines, live leaderboard, coins, and reward redemptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
